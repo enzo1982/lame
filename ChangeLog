@@ -7,6 +7,78 @@
 
 -- 
 
+2026-12-09 11:46  aleidinger
+
+	* doc/html/history.html:
+	  prepare for a LAME 4.1 release
+
+2026-12-09 11:44  aleidinger
+
+	* configure.ac, doc/man/lame.1, doc/man/mp3rtp.1, doc/man/mp3x.1,
+	  libmp3lame/version.h:
+	  prepare for a LAME 4.1 release
+
+2026-12-09 11:29  aleidinger
+
+	* doc/Doxyfile-internal.in, doc/Doxyfile.in,
+	  doc/doxygen/internal.md, doc/doxygen/mainpage.md,
+	  libmp3lame/psymodel.c:
+	  Link the architecture diagrams from the API documentation
+
+2026-12-09 11:29  aleidinger
+
+	* Makefile.am, Makefile.in, doc/Makefile.am, doc/Makefile.in,
+	  doc/doxygen/architecture, doc/doxygen/architecture/arch-api.html,
+	  doc/doxygen/architecture/arch-overview.html,
+	  doc/doxygen/architecture/arch-psymodel.html,
+	  doc/doxygen/architecture/arch-quantize.html,
+	  maintainer/architecture, maintainer/architecture/README.md,
+	  maintainer/architecture/api.sequence.json,
+	  maintainer/architecture/lame-style.mjs,
+	  maintainer/architecture/overview.architecture.json,
+	  maintainer/architecture/psymodel.dataflow.json,
+	  maintainer/architecture/quantize.workflow.json,
+	  maintainer/architecture/regenerate.sh:
+	  Add diagrams of the encoder's architecture, with their sources
+
+2026-12-09 11:29  aleidinger
+
+	* maintainer/gen-build-matrix.ps1:
+	  Give a helper variable in gen-build-matrix.ps1 its own name
+	  
+	  PowerShell does not tell $Dir from $dir, so the local variable of
+	  the
+	  two dependency helpers had the same name as the -Dir parameter.
+	  The
+	  generated matrix does not change.
+
+2026-12-09 11:29  aleidinger
+
+	* AGENTS.md, Makefile.am, Makefile.in:
+	  Add AGENTS.md, a guide for contributors and their coding agents
+
+2026-12-09 11:29  aleidinger
+
+	* HACKING:
+	  Update HACKING to the current tree
+
+2026-12-09 11:28  aleidinger
+
+	* ACM/ADbg/Makefile.in, ACM/Makefile.in, ACM/ddk/Makefile.in,
+	  ACM/tinyxml/Makefile.in, Dll/Makefile.in, Makefile.in,
+	  STYLEGUIDE, aclocal.m4, configure, doc/Makefile.in,
+	  doc/html/Makefile.in, doc/man/Makefile.in, dshow/Makefile.in,
+	  frontend/Makefile.in, include/Makefile.in,
+	  libmp3lame/Makefile.in, libmp3lame/vector/Makefile.in,
+	  mac/Makefile.in, misc/Makefile.in, mpglib/Makefile.in,
+	  test/Makefile.in, test/unit/Makefile.in, vc_solution/Makefile.in:
+	  Update STYLEGUIDE to the current coding rules
+
+2026-11-06 08:06  aleidinger
+
+	* ChangeLog:
+	  Update the ChangeLog
+
 2026-11-06 07:53  aleidinger
 
 	* libmp3lame/version.h:
