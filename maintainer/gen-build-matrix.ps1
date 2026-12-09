@@ -142,14 +142,14 @@ $smoke = Join-Path $SrcDir "maintainer\smoke-clients.ps1"
 # and usable"; empty means the cell is skipped.
 $vcsol = Join-Path $SrcDir "vc_solution"
 function Probe-Dep($override, $default, $marker) {
-	$dir = if ($override) { $override } else { $default }
-	if ($dir -and (Test-Path (Join-Path $dir $marker))) { return (Resolve-Path $dir).Path }
+	$path = if ($override) { $override } else { $default }
+	if ($path -and (Test-Path (Join-Path $path $marker))) { return (Resolve-Path $path).Path }
 	return ""
 }
 function Dep-Root($override, $default) {
-	$dir = if ($override) { $override } else { $default }
-	if (Test-Path $dir) { return (Resolve-Path $dir).Path }
-	return $dir
+	$path = if ($override) { $override } else { $default }
+	if (Test-Path $path) { return (Resolve-Path $path).Path }
+	return $path
 }
 $mpg123Root  = Dep-Root $Mpg123Dir (Join-Path $vcsol "mpg123")
 $sndfileRoot = Dep-Root $LibsndfileDir (Join-Path $vcsol "libsndfile")
