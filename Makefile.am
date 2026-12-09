@@ -13,6 +13,7 @@ CLEANFILES = testcase.new.mp3
 
 EXTRA_DIST = \
 	.clang-format \
+	AGENTS.md \
 	API \
 	DEFINES \
 	HACKING \
