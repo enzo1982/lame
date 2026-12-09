@@ -393,6 +393,10 @@ EXTRA_DIST = Doxyfile.in Doxyfile-common.in Doxyfile-internal.in \
 	maintainer-gen-api-docs.md \
 	maintainer-gen-usage.md \
 	doxygen/api.dox \
+	doxygen/architecture/arch-api.html \
+	doxygen/architecture/arch-overview.html \
+	doxygen/architecture/arch-psymodel.html \
+	doxygen/architecture/arch-quantize.html \
 	doxygen/mainpage.md \
 	doxygen/maintainer.md \
 	doxygen/DoxygenLayout.xml \

@@ -421,6 +421,13 @@ EXTRA_DIST = \
 	testcase.mp3 \
 	testcase.wav \
 	maintainer/abicheck.sh \
+	maintainer/architecture/README.md \
+	maintainer/architecture/api.sequence.json \
+	maintainer/architecture/lame-style.mjs \
+	maintainer/architecture/overview.architecture.json \
+	maintainer/architecture/psymodel.dataflow.json \
+	maintainer/architecture/quantize.workflow.json \
+	maintainer/architecture/regenerate.sh \
 	maintainer/analyze-msvc.ps1 \
 	maintainer/analyze/baseline.txt \
 	maintainer/abi/libmp3lame.abi \
