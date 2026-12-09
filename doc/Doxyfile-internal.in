@@ -63,6 +63,12 @@ INPUT                  = @LAME_SRCDIR@/include \
 # this configuration reads the maintainer documents, so only this one sets it.
 LAYOUT_FILE            = @LAME_SRCDIR@/doc/doxygen/DoxygenLayout-internal.xml
 
+# The architecture diagrams, each a page of its own that internal.md links.
+HTML_EXTRA_FILES      += @LAME_SRCDIR@/doc/doxygen/architecture/arch-overview.html \
+                         @LAME_SRCDIR@/doc/doxygen/architecture/arch-psymodel.html \
+                         @LAME_SRCDIR@/doc/doxygen/architecture/arch-quantize.html \
+                         @LAME_SRCDIR@/doc/doxygen/architecture/arch-api.html
+
 # Surface the internals: static functions, otherwise-undocumented entities and
 # @internal-marked notes, plus cross-referenced source and call relations.
 EXTRACT_STATIC         = YES

@@ -11,7 +11,8 @@ frontend, developed and maintained by [The LAME Project](https://lame.sf.net).
   `include/lame.h`, the only header LAME installs. A program calls
   lame_init(), sets the parameters and calls lame_init_params(). It then
   passes PCM to lame_encode_buffer() or one of its variants, and ends with
-  lame_encode_flush() and lame_close().
+  lame_encode_flush() and lame_close(). [A diagram](arch-api.html) shows
+  this order.
 - `libmp3lame/` contains the encoder itself. Most of it is internal and not
   part of the stable API or ABI.
 - `frontend/` contains the `lame` command-line tool, which uses the library.

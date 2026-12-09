@@ -43,6 +43,11 @@ HIDE_UNDOC_CLASSES     = YES
 # having to find it.
 LAYOUT_FILE            = @LAME_SRCDIR@/doc/doxygen/DoxygenLayout.xml
 
+# The diagram of the API calls, a page of its own that the main page links. The
+# other diagrams show the encoder's internals and are in the internal
+# documentation only.
+HTML_EXTRA_FILES      += @LAME_SRCDIR@/doc/doxygen/architecture/arch-api.html
+
 # A file page here lists the headers that translation unit includes, which for
 # the public reference means internal headers a caller may not include and that
 # are not even installed. The internal documentation is where that is useful.

@@ -20,6 +20,12 @@ library.
 
 Longer notes on how a part of LAME works, and why it works that way:
 
+- Four diagrams show how the encoder fits together, each on a page of its
+  own: [the components and one frame](arch-overview.html),
+  [the psychoacoustic model](arch-psymodel.html),
+  [quantization and bitrate control](arch-quantize.html) and
+  [the order of the API calls](arch-api.html). Their sources are in
+  `maintainer/architecture/`.
 - @ref vector_dispatch - the tiers of SIMD routines that LAME selects at run
   time, and why each tier has the routines it has. There is no SSE4.1 or
   SSE4.2 tier, the VBR noise estimate has an SSE2 version only, and the
